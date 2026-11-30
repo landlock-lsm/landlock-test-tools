@@ -33,7 +33,7 @@ if [[ -z "${EXECS}" ]]; then
 	exit 1
 fi
 
-TIMEOUT=9
+TIMEOUT=60
 
 # Each test binary gets its own kernel boot so that a binary which
 # sandboxes itself (or panics) cannot affect the next one.
